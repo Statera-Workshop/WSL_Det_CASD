@@ -1,0 +1,17 @@
+{
+ "name": "wsod_casd",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, mAP50 above objectness alone",
+ "metric": "val mAP50 (Car, Pedestrian, Cyclist)",
+ "value": 0.0043,
+ "chance": 0.0002,
+ "first10_loss": 0.94437,
+ "last10_loss": 0.17801,
+ "gpu_h": 0.042,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 15:41",
+ "notes": "CASD (Huang et al. 2020) reduced: comprehensive attention self-distillation over the flip transformation - the WSDDN and refinement scores of the image and of its flipped copy (flipped proposals) are tied by MSE (weight 1) and their average gives the pseudo labels of 3 OICR streams. Workshop: no multi-scale / layer-wise attention maps; CorLoc (val, present classes) 0.037; 5011 train frames with image-level labels, 6000 steps; seed 777"
+}
